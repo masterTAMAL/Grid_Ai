@@ -1,0 +1,20 @@
+# ── Phase 1: Persona Router ──────────────────────────────────────────────────
+# Offline demo uses numpy only. Uncomment below for production embeddings.
+numpy>=1.24
+
+# sentence-transformers==3.0.1   # production semantic embeddings
+# faiss-cpu==1.8.0               # production vector store
+
+# ── Phase 2: Content Engine (LangGraph) ─────────────────────────────────────
+# Offline demo uses mock LLM. Uncomment for production.
+# langgraph>=0.1.0
+# langchain>=0.2.0
+# langchain-openai>=0.1.0        # OpenAI / GPT-4o
+# langchain-groq>=0.1.0          # Groq / Llama-3 (free tier)
+# langchain-ollama>=0.1.0        # Ollama / local Llama-3
+
+# ── Phase 3: Combat Engine ───────────────────────────────────────────────────
+# No additional deps — uses same LLM stack as Phase 2
+
+# ── Utilities ────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
